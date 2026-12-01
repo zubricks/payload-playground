@@ -10,7 +10,7 @@ then run `pnpm seed:hierarchy`. The shared-folder configuration is already inclu
 
 > [!IMPORTANT]
 > This project currently uses Payload
-> [`4.0.0-beta.8`](https://github.com/payloadcms/payload/releases/tag/v4.0.0-beta.8). Pin the version
+> [`4.0.0-beta.12`](https://github.com/payloadcms/payload/releases/tag/v4.0.0-beta.12). Pin the version
 > and test the full upgrade path before applying these patterns to a production project.
 
 Payload v3 could be customized extensively, but deep Admin styling often meant targeting internal
@@ -76,7 +76,7 @@ repository-owned hero imagery. Website presentation remains separate from the Ad
 
 ### 1. Clone and install
 
-Requirements: Node.js **24.22.1+**, pnpm **9, 10, or 11**, Git, and a running MongoDB instance
+Requirements: Node.js **24.22.3+ on the 24.x line, or 26.13.1+**, pnpm **9, 10, or 11**, Git, and a running MongoDB instance
 (local or hosted). Use a separate development database for this demo.
 
 ```bash
