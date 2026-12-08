@@ -119,6 +119,11 @@ export default buildConfig({
       // Feel free to delete this at any time. Simply remove the line below.
       beforeLogin: ['@/components/BeforeLogin'],
       views: {
+        postsKanban: {
+          Component: '@/components/PostsKanban',
+          path: '/posts-board',
+          meta: { title: 'Posts board' },
+        },
         uiLab: {
           Component: '@/components/UILab',
           meta: {

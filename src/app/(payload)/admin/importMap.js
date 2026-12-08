@@ -20,6 +20,7 @@ import { MetaDescriptionComponent as MetaDescriptionComponent_a8a977ebc872c5d5ea
 import { PreviewComponent as PreviewComponent_a8a977ebc872c5d5ea7ee689724c0860 } from '@payloadcms/plugin-seo/client'
 import { HorizontalRuleFeatureClient as HorizontalRuleFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { BlocksFeatureClient as BlocksFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
+import { default as default_a25bc87a218cdef817c077c4b3673a6b } from '@/components/PostsKanban/PostsListView'
 import { LinkToDoc as LinkToDoc_aead06e4cbf6b2620c5c51c9ab283634 } from '@payloadcms/plugin-search/client'
 import { ReindexButton as ReindexButton_aead06e4cbf6b2620c5c51c9ab283634 } from '@payloadcms/plugin-search/client'
 import { LLMInstructionsDescription as LLMInstructionsDescription_3817bf644402e67bfe6577f60ef982de } from '@payloadcms/ui'
@@ -37,6 +38,7 @@ import { LightCreamThemeProvider as LightCreamThemeProvider_6e20869cec2990fb4c23
 import { AdminUIThemesProvider as AdminUIThemesProvider_3d46b45d5e57b786067916bc3fb093f8 } from 'payload-admin-ui-themes/client'
 import { FolderIcon as FolderIcon_3817bf644402e67bfe6577f60ef982de } from '@payloadcms/ui'
 import { HierarchySidebarTabServer as HierarchySidebarTabServer_ab83ff7e88da8d3530831f296ec4756a } from '@payloadcms/ui/rsc'
+import { default as default_6300bf29254de18620df4151339f1e20 } from '@/components/PostsKanban'
 import { default as default_7465a78e4f04b3ea09da03f06a806b98 } from '@/components/UILab'
 import { StudioWelcomeWidget as StudioWelcomeWidget_a2de49b97d0f53ff7d80483f8c45768c } from '@/components/ContentStudioDashboard'
 import { ContentOverviewWidget as ContentOverviewWidget_a2de49b97d0f53ff7d80483f8c45768c } from '@/components/ContentStudioDashboard'
@@ -80,6 +82,7 @@ export const importMap = {
   "@payloadcms/plugin-seo/client#PreviewComponent": PreviewComponent_a8a977ebc872c5d5ea7ee689724c0860,
   "@payloadcms/richtext-lexical/client#HorizontalRuleFeatureClient": HorizontalRuleFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#BlocksFeatureClient": BlocksFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
+  "@/components/PostsKanban/PostsListView#default": default_a25bc87a218cdef817c077c4b3673a6b,
   "@payloadcms/plugin-search/client#LinkToDoc": LinkToDoc_aead06e4cbf6b2620c5c51c9ab283634,
   "@payloadcms/plugin-search/client#ReindexButton": ReindexButton_aead06e4cbf6b2620c5c51c9ab283634,
   "@payloadcms/ui#LLMInstructionsDescription": LLMInstructionsDescription_3817bf644402e67bfe6577f60ef982de,
@@ -97,6 +100,7 @@ export const importMap = {
   "payload-admin-ui-themes/client#AdminUIThemesProvider": AdminUIThemesProvider_3d46b45d5e57b786067916bc3fb093f8,
   "@payloadcms/ui#FolderIcon": FolderIcon_3817bf644402e67bfe6577f60ef982de,
   "@payloadcms/ui/rsc#HierarchySidebarTabServer": HierarchySidebarTabServer_ab83ff7e88da8d3530831f296ec4756a,
+  "@/components/PostsKanban#default": default_6300bf29254de18620df4151339f1e20,
   "@/components/UILab#default": default_7465a78e4f04b3ea09da03f06a806b98,
   "@/components/ContentStudioDashboard#StudioWelcomeWidget": StudioWelcomeWidget_a2de49b97d0f53ff7d80483f8c45768c,
   "@/components/ContentStudioDashboard#ContentOverviewWidget": ContentOverviewWidget_a2de49b97d0f53ff7d80483f8c45768c,

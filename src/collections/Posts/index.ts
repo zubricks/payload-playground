@@ -52,6 +52,7 @@ export const Posts: CollectionConfig = {
     },
   },
   admin: {
+    components: { views: { list: { Component: '@/components/PostsKanban/PostsListView' } } },
     defaultColumns: ['title', 'featured', 'slug', 'updatedAt'],
     livePreview: {
       url: ({ data, req }) =>
@@ -70,6 +71,19 @@ export const Posts: CollectionConfig = {
     useAsTitle: 'title',
   },
   fields: [
+    {
+      name: 'editorialStage',
+      type: 'select',
+      admin: {
+        position: 'sidebar',
+        description: 'Editorial progress only. Use the document actions to publish or unpublish.',
+      },
+      options: [
+        { label: 'Draft', value: 'draft' },
+        { label: 'Review', value: 'review' },
+        { label: 'Ready', value: 'ready' },
+      ],
+    },
     createFolderField({ relationTo: 'folders' }),
     {
       name: 'title',

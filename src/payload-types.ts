@@ -449,6 +449,10 @@ export interface Page {
  */
 export interface Post {
   id: string;
+  /**
+   * Editorial progress only. Use the document actions to publish or unpublish.
+   */
+  editorialStage?: ('draft' | 'review' | 'ready') | null;
   _h_folders?: (string | null) | Folder;
   /**
    * Write a clear headline that will work in navigation, search, and social.
@@ -1401,6 +1405,7 @@ export interface FormBlockSelect<T extends boolean = true> {
  * via the `definition` "posts_select".
  */
 export interface PostsSelect<T extends boolean = true> {
+  editorialStage?: T;
   _h_folders?: T;
   title?: T;
   heroImage?: T;

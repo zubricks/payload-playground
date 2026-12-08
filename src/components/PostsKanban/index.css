@@ -1,0 +1,178 @@
+@layer payload {
+  .posts-kanban {
+    padding-block: var(--spacer-3) var(--spacing-view-bottom);
+    color: var(--color-text);
+  }
+  .posts-kanban__header {
+    margin-block-end: var(--spacer-4);
+  }
+  .posts-kanban__header h1 {
+    margin: 0;
+    font-size: var(--text-heading-xl-font-size);
+    font-weight: var(--text-heading-xl-font-weight);
+    line-height: var(--text-heading-xl-line-height);
+  }
+  .posts-kanban__filters {
+    display: flex;
+    gap: var(--spacer-2-5);
+    align-items: center;
+    flex-wrap: wrap;
+    margin-block-end: var(--spacer-3);
+  }
+  .posts-kanban__search {
+    flex: 0 1 24rem;
+    min-width: 12rem;
+  }
+  .posts-kanban__author {
+    flex: 0 1 12rem;
+    min-width: 9rem;
+  }
+  .posts-kanban__views {
+    margin-inline-start: auto;
+  }
+  .posts-kanban__count {
+    margin-block: var(--spacer-2) var(--spacer-3);
+    color: var(--color-text-secondary);
+    font-size: var(--text-body-small-font-size);
+  }
+  .posts-kanban__error {
+    display: grid;
+    justify-items: start;
+    gap: var(--spacer-2);
+    margin-block: var(--spacer-3);
+  }
+  .posts-kanban__columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacer-3);
+    align-items: start;
+  }
+  .posts-kanban__column {
+    min-height: 12rem;
+    background: var(--color-bg-secondary);
+    border: var(--stroke-width-small) solid var(--color-border);
+    border-radius: var(--radius-large);
+    padding: var(--spacer-2-5);
+  }
+  .posts-kanban__column h2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-block: 0 var(--spacer-2-5);
+    font-size: var(--text-heading-small-font-size);
+  }
+  .posts-kanban__column h2 span {
+    color: var(--color-text-secondary);
+    font-size: var(--text-body-small-font-size);
+  }
+  .posts-kanban__card {
+    background: var(--color-bg);
+    border: var(--stroke-width-small) solid var(--color-border);
+    border-radius: var(--radius-medium);
+    padding: var(--spacer-2-5);
+    margin-block-start: var(--spacer-2);
+    overflow-wrap: anywhere;
+  }
+  .posts-kanban__card[draggable='true'] {
+    cursor: grab;
+  }
+  .posts-kanban__open {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    align-items: start;
+    gap: var(--spacer-2-5);
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-align: start;
+    cursor: pointer;
+    font: inherit;
+  }
+  .posts-kanban__open--no-image {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .posts-kanban__open:focus-visible {
+    outline: 2px solid var(--color-text-brand);
+    outline-offset: 3px;
+  }
+  .posts-kanban__open img {
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: cover;
+    border-radius: var(--radius-small);
+  }
+  .posts-kanban__summary {
+    display: grid;
+    gap: var(--spacer-1);
+  }
+  .posts-kanban__summary strong {
+    font-size: var(--text-body-medium-bold-font-size);
+    font-weight: var(--text-body-medium-bold-font-weight);
+    line-height: var(--text-body-medium-bold-line-height);
+  }
+  .posts-kanban__author-name {
+    color: var(--color-text-secondary);
+    font-size: var(--text-body-small-font-size);
+    line-height: var(--text-body-small-line-height);
+  }
+  .posts-kanban__metadata {
+    display: flex;
+    gap: var(--spacer-2);
+    margin-block-start: var(--spacer-2);
+  }
+  .posts-kanban__empty {
+    color: var(--color-text-secondary);
+    padding-block: var(--spacer-3);
+    margin: 0;
+    font-size: var(--text-body-small-font-size);
+  }
+  /* The stock toggle accepts only table/grid. The custom collection view replaces
+     its visible control with a public three-option composition; list/grid bodies stay native. */
+  .collection-list--posts:has(.posts-view-switcher)
+    .list-controls__actions
+    > .segmented-control:not(.posts-view-switcher) {
+    display: none;
+  }
+  .posts-view-switcher--toolbar {
+    order: 1;
+  }
+  .collection-list--posts .list-controls__actions > .list-controls__create-new {
+    order: 2;
+  }
+  .collection-list--posts .list-controls__actions > .list-controls__popup {
+    order: 3;
+  }
+  .posts-layout-mobile {
+    display: none;
+  }
+  @media (max-width: 900px) {
+    .posts-kanban__columns {
+      grid-template-columns: 1fr;
+    }
+    .posts-kanban__column {
+      min-height: 0;
+    }
+  }
+  @media (max-width: 768px) {
+    .posts-kanban__search {
+      flex: 1 1 100%;
+    }
+    .posts-kanban__author {
+      flex: 1 1 9rem;
+      max-width: 14rem;
+    }
+    .posts-kanban__views {
+      margin-inline-start: 0;
+    }
+    .posts-view-switcher--toolbar {
+      display: none;
+    }
+    .posts-layout-mobile {
+      display: flex;
+      justify-content: flex-end;
+      padding-block: var(--spacer-2);
+    }
+  }
+}
